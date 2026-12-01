@@ -1,11 +1,16 @@
-TRABAP website for Replit
+TRABAP website for GitHub Pages
 
-1. Create a Replit project using HTML, CSS, JS (Static site).
-2. Upload index.html, style.css, script.js, and logo.jpg into the project root.
-3. Press Run.
+Upload index.html, style.css, script.js, logo.jpg into the root of your GitHub repository.
+Then Settings > Pages > Deploy from a branch > main > /(root).
 
-The YouTube player is embedded from the link supplied by the user and is set to attempt autoplay and looping.
+Updates in this version:
+- Spotify track embed: https://open.spotify.com/track/5JULPd2oCK3Tz0kafLQSvl
+- Application form accepts profile photo uploads (max 700 KB).
+- Application form includes Instagram handle or profile URL.
+- Admin application list displays applicant Instagram.
+- Approving an application adds the member photo and Instagram link to the member directory.
+- Member directory displays clickable Instagram links.
 
-IMPORTANT:
-Browsers and mobile devices often block autoplay with sound. If it does not start, visitors must tap Play in the embedded YouTube player once. The video owner may also disable embedding.
-This starter is a front-end demo. Applications and members are stored in each visitor's browser localStorage, not shared between devices. Demo admin password is trabap2026 and is visible in script.js; it is NOT secure. Before public use, connect a backend/database and real authentication. Replace social links (#), sample members, and leader display name with your own details.
+Important limitations:
+This is a static front-end demo. Applications and members are stored in each visitor's own browser localStorage, not shared with the site owner or other visitors. The sample admin password is visible in script.js and is not secure. For real shared applications/admin management, connect a backend/database and proper authentication.
+Spotify embeds cannot be forced to autoplay with sound; visitors may need to tap Play in the Spotify player.
